@@ -1,0 +1,8 @@
+langchain
+faiss-cpu
+sentence-transformers
+ollama
+langchain-community
+langchain-core
+tqdm
+langchain-ollama
