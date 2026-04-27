@@ -14,7 +14,7 @@ def load_vectorstore():
     )
     return vectorstore
 
-def retrieve(query):
+def retrieve_with_scores(query):
     vectorstore = load_vectorstore()
 
     retriever = vectorstore.as_retriever(
