@@ -49,9 +49,7 @@ def compress_context(query, docs):
     
     return compressed_docs
 
-def build_prompt(query, documents):
-    context = "\n\n".join([doc.page_content for doc in documents])
-
+def build_prompt(query, context):
     prompt = f"""
     You are a helpful AI assistant.
 
@@ -65,7 +63,6 @@ def build_prompt(query, documents):
 
     Answer:
     """
-
     return prompt
 
 
