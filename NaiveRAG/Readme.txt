@@ -1,1 +1,1 @@
-User → Retrieval → LLM → Answer
+Query → Embed → Vector Search → Top-K → LLM → Answer

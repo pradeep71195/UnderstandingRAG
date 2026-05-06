@@ -30,4 +30,6 @@ Query → Rewrite → Hybrid Retrieval (BM25 + FAISS)
                       ↓
                  Re-rank
                       ↓
+                 Context Compression
+                      ↓
                  LLM Answer
